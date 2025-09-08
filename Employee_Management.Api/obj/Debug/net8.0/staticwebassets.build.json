@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "A5OQts70YpF0IpHGr0vpz4dHYO2bu6rbIoEMian9UKM=",
+  "Source": "Employee_Management.Api",
+  "BasePath": "_content/Employee_Management.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

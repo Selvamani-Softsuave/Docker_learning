@@ -1,0 +1,11 @@
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\bin\Debug\net8.0\Employee_Management.Entity.deps.json
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\bin\Debug\net8.0\Employee_Management.Entity.dll
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\bin\Debug\net8.0\Employee_Management.Entity.pdb
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\obj\Debug\net8.0\Employee_Management.Entity.GeneratedMSBuildEditorConfig.editorconfig
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\obj\Debug\net8.0\Employee_Management.Entity.AssemblyInfoInputs.cache
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\obj\Debug\net8.0\Employee_Management.Entity.AssemblyInfo.cs
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\obj\Debug\net8.0\Employee_Management.Entity.csproj.CoreCompileInputs.cache
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\obj\Debug\net8.0\Employee_Management.Entity.dll
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\obj\Debug\net8.0\refint\Employee_Management.Entity.dll
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\obj\Debug\net8.0\Employee_Management.Entity.pdb
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Entity\obj\Debug\net8.0\ref\Employee_Management.Entity.dll

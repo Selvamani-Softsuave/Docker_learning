@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Selvamani\\Projects\\EmployeeManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|solutionrelative:employee_management.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|solutionrelative:employee_management.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.api\\employee_management.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|solutionrelative:employee_management.api\\employee_management.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.bussiness\\database\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|solutionrelative:employee_management.bussiness\\database\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|solutionrelative:employee_management.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C5ED6C-CE3C-4AF5-BE6C-F123929BBB35}|Employee_Management.Service\\Employee_Management.Bussiness.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.service\\services\\implements\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C5ED6C-CE3C-4AF5-BE6C-F123929BBB35}|Employee_Management.Service\\Employee_Management.Bussiness.csproj|solutionrelative:employee_management.service\\services\\implements\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C5ED6C-CE3C-4AF5-BE6C-F123929BBB35}|Employee_Management.Service\\Employee_Management.Bussiness.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.service\\infrastructure\\automapper\\employeemapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C5ED6C-CE3C-4AF5-BE6C-F123929BBB35}|Employee_Management.Service\\Employee_Management.Bussiness.csproj|solutionrelative:employee_management.service\\infrastructure\\automapper\\employeemapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|solutionrelative:employee_management.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.bussiness\\implements\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|solutionrelative:employee_management.bussiness\\implements\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.bussiness\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|solutionrelative:employee_management.bussiness\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.api\\extentions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|solutionrelative:employee_management.api\\extentions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.api\\employee_management.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3F3BCE50-F0EF-4891-AE03-D1589FF82497}|Employee_Management.Api\\Employee_Management.Api.csproj|solutionrelative:employee_management.api\\employee_management.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.bussiness\\implements\\sample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|solutionrelative:employee_management.bussiness\\implements\\sample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|e:\\selvamani\\projects\\employeemanagement\\employee_management.bussiness\\interfaces\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149F8AA0-6B6C-4AE2-9174-EA4EC903F31B}|Employee_Management.Bussiness\\Employee_Management.Data.csproj|solutionrelative:employee_management.bussiness\\interfaces\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "Employee_Management.Api\\Dockerfile",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Dockerfile",
+              "RelativeToolTip": "Employee_Management.Api\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-06T12:40:44.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee_Management.Api.csproj",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Employee_Management.Api.csproj",
+              "RelativeDocumentMoniker": "Employee_Management.Api\\Employee_Management.Api.csproj",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Employee_Management.Api.csproj",
+              "RelativeToolTip": "Employee_Management.Api\\Employee_Management.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-06T12:40:25.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Database\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Bussiness\\Database\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Database\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Employee_Management.Bussiness\\Database\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T10:54:10.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Service\\Services\\Implements\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Service\\Services\\Implements\\EmployeeService.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Service\\Services\\Implements\\EmployeeService.cs",
+              "RelativeToolTip": "Employee_Management.Service\\Services\\Implements\\EmployeeService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T14:45:15.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Api\\Program.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Program.cs",
+              "RelativeToolTip": "Employee_Management.Api\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T13:44:13.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Api\\Controllers\\EmployeeController.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Employee_Management.Api\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAWwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T13:18:44.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeMapperProfile.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Service\\Infrastructure\\AutoMapper\\EmployeeMapperProfile.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Service\\Infrastructure\\AutoMapper\\EmployeeMapperProfile.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Service\\Infrastructure\\AutoMapper\\EmployeeMapperProfile.cs",
+              "RelativeToolTip": "Employee_Management.Service\\Infrastructure\\AutoMapper\\EmployeeMapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T10:58:29.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeRepo.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Implements\\EmployeeRepo.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Bussiness\\Implements\\EmployeeRepo.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Implements\\EmployeeRepo.cs",
+              "RelativeToolTip": "Employee_Management.Bussiness\\Implements\\EmployeeRepo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T14:43:55.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Employee_Management.Api\\appsettings.json",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\appsettings.json",
+              "RelativeToolTip": "Employee_Management.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-08T13:27:46.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Bussiness\\Model\\Employee.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Model\\Employee.cs",
+              "RelativeToolTip": "Employee_Management.Bussiness\\Model\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T10:49:50.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IEmployeeRepo.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Interfaces\\IEmployeeRepo.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Bussiness\\Interfaces\\IEmployeeRepo.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Interfaces\\IEmployeeRepo.cs",
+              "RelativeToolTip": "Employee_Management.Bussiness\\Interfaces\\IEmployeeRepo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAlwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T07:20:25.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Extentions\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Api\\Extentions\\ServiceCollectionExtensions.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Extentions\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "Employee_Management.Api\\Extentions\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T10:53:09.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee_Management.Api.http",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Employee_Management.Api.http",
+              "RelativeDocumentMoniker": "Employee_Management.Api\\Employee_Management.Api.http",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Api\\Employee_Management.Api.http",
+              "RelativeToolTip": "Employee_Management.Api\\Employee_Management.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-05-13T10:53:26.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Sample.cs",
+              "DocumentMoniker": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Implements\\Sample.cs",
+              "RelativeDocumentMoniker": "Employee_Management.Bussiness\\Implements\\Sample.cs",
+              "ToolTip": "E:\\Selvamani\\Projects\\EmployeeManagement\\Employee_Management.Bussiness\\Implements\\Sample.cs",
+              "RelativeToolTip": "Employee_Management.Bussiness\\Implements\\Sample.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:12:12.009Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

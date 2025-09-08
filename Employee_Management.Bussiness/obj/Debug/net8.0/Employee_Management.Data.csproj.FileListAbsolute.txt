@@ -1,0 +1,17 @@
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\bin\Debug\net8.0\Employee_Management.Data.deps.json
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\bin\Debug\net8.0\Employee_Management.Data.runtimeconfig.json
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\bin\Debug\net8.0\Employee_Management.Data.dll
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\bin\Debug\net8.0\Employee_Management.Data.pdb
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\bin\Debug\net8.0\Employee_Management.Entity.dll
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\bin\Debug\net8.0\Employee_Management.Entity.pdb
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee_Management.Data.csproj.AssemblyReference.cache
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee_Management.Data.GeneratedMSBuildEditorConfig.editorconfig
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee_Management.Data.AssemblyInfoInputs.cache
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee_Management.Data.AssemblyInfo.cs
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee_Management.Data.csproj.CoreCompileInputs.cache
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee.08B0247F.Up2Date
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee_Management.Data.dll
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\refint\Employee_Management.Data.dll
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee_Management.Data.pdb
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\Employee_Management.Data.genruntimeconfig.cache
+E:\Selvamani\Projects\EmployeeManagement\Employee_Management.Bussiness\obj\Debug\net8.0\ref\Employee_Management.Data.dll
